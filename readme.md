@@ -1,7 +1,8 @@
 # Information
 IMSAI8080 calypso core.
-
 The core needs the Calypso powerpack psram to work.
+
+NOTE: Added Poseidon port from IMSAI8080 calypso core. Thanks to @teiram and all RetroWiki Team. 
 
 # Credits
 - Viacheslav Slavinsky and Sorgelig: WD1793 implementation.
